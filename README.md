@@ -2,6 +2,10 @@
   <img src="hero.png" alt="ex(124; {C3, C4}) >= 630 extremal girth-5 graph" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25551377"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25551377.svg" alt="DOI 10.5281/zenodo.25551377" /></a>
+</p>
+
 # New Extremal Girth-5 Graph Lower Bound: ex(124; {C₃, C₄}) ≥ 630
 
 An explicit, independently machine-verified simple undirected graph on **n = 124** vertices with **630** edges and **girth 5** (zero triangles C₃, zero 4-cycles C₄), strictly improving the published lower bound for [OEIS A006856](https://oeis.org/A006856):
@@ -76,6 +80,18 @@ lean ex_124_girth5_630_cert.lean
 ---
 
 ## Citation & License
+
+### BibTeX
+```bibtex
+@dataset{larkin2026ex124girth5,
+  author    = {Sean Larkin},
+  title     = {New Extremal Girth-5 Graph Lower Bound: ex(124; {C3, C4}) >= 630 (Lean 4.36.0 Pure-Kernel Verified)},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25551377},
+  url       = {https://doi.org/10.5281/zenodo.25551377}
+}
+```
 
 Dedicated to the public domain under **CC0 1.0 Universal** (`LICENSE`).
 Builds directly on the open dataset and problem formulation of:
