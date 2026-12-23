@@ -18,6 +18,8 @@ An explicit, independently machine-verified simple undirected graph on **n = 124
 | Connectivity & Diameter | Connected, diameter **3** |
 | Degree Distribution | `{9: 18, 10: 68, 11: 38}` |
 | Previous Published Bound | `629` ([Goedgebeur, Jooken, Joret & Van den Eede, arXiv:2508.05562v2](https://arxiv.org/abs/2508.05562)) |
+| Companion Records | [ex(198; {C₃, C₄}) ≥ 1167](https://github.com/TheLarkInn/ex-198-girth5-1167) (`DOI: 10.5281/zenodo.25551382`), [ex(199; {C₃, C₄}) ≥ 1174](https://github.com/TheLarkInn/ex-199-girth5-1174) (`DOI: 10.5281/zenodo.25569824`) |
+| Zenodo DOI | [`10.5281/zenodo.25551377`](https://doi.org/10.5281/zenodo.25551377) |
 | Formal Verification | Lean 4.36.0 pure kernel (`decide +kernel`, zero Mathlib, zero `sorryAx`, zero `native_decide`) |
 
 ---
